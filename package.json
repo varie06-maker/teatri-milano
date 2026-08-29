@@ -10,16 +10,10 @@
   "build": {
     "appId": "it.teatrimilano.app",
     "productName": "Teatri di Milano",
-    "win": {
-      "target": "nsis",
-      "icon": "src/icon.ico"
-    },
-    "nsis": {
-      "oneClick": true,
-      "perMachine": false,
-      "createDesktopShortcut": true,
-      "createStartMenuShortcut": true
-    },
+   "win": {
+  "target": "portable",
+  "icon": "src/icon.ico"
+}
     "files": [
       "src/**/*",
       "package.json"
