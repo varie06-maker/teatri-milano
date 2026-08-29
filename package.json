@@ -10,10 +10,9 @@
   "build": {
     "appId": "it.teatrimilano.app",
     "productName": "Teatri di Milano",
-   "win": {
-  "target": "portable",
-  "icon": "src/icon.ico"
-}
+    "win": {
+      "target": "portable"
+    },
     "files": [
       "src/**/*",
       "package.json"
